@@ -1,5 +1,5 @@
 import express from 'express';
-import { createnotes, deletenotes, getallnotes, getnotebyid, updatenotes } from '../controllers/notescontroller.js';
+import { createnotes, deletenotes, getallnotes, getnotebyid, updatenotes } from '../controllers/Notescontroller.js';
 const router = express.Router();
 
 router.get('/',getallnotes);
