@@ -1,0 +1,21 @@
+{
+  "name": "notes",
+  "version": "1.0.0",
+  "description": "A full-stack Notes Application built using the MERN stack. Users can create, read, update, and delete notes through a clean React frontend with a Node.js + Express backend and MongoDB database.",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend",
+    "start": "npm run start --prefix backend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thrilok752/mern-notes-web.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/thrilok752/mern-notes-web/issues"
+  },
+  "homepage": "https://github.com/thrilok752/mern-notes-web#readme"
+}
