@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@plugin "daisyui"{
+    themes: forest,abyss,lemonade,cmyk,acid,retro;
+};
